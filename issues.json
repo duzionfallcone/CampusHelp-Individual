@@ -1,0 +1,122 @@
+[
+  {
+    "title": "T01 - Develop project charter",
+    "body": "## Objective\nDevelop project charter for CampusHelp.\n## Description\nDefine scope, constraints and three measurable criteria.\n## Deliverable\nproject-charter.md\n## Acceptance criteria\n- [ ] Define scope, constraints and three measurable criteria\n- [ ] Self-review documented (individual adaptation).\n## Dependency\nNone\n## Estimated effort\n4 hours\n## Priority\nHigh\n## Completion evidence\nPending actual work; add file and pull request links.",
+    "label": "documentation",
+    "milestone": 1,
+    "hours": 4,
+    "priority": "High",
+    "start": 1,
+    "end": 1
+  },
+  {
+    "title": "T02 - Gather stakeholder requirements",
+    "body": "## Objective\nGather stakeholder requirements for CampusHelp.\n## Description\nCover all six features and identify stakeholders.\n## Deliverable\nrequirements.md\n## Acceptance criteria\n- [ ] Cover all six features and identify stakeholders\n- [ ] Self-review documented (individual adaptation).\n## Dependency\nNone\n## Estimated effort\n4 hours\n## Priority\nHigh\n## Completion evidence\nPending actual work; add file and pull request links.",
+    "label": "requirements",
+    "milestone": 1,
+    "hours": 4,
+    "priority": "High",
+    "start": 1,
+    "end": 2
+  },
+  {
+    "title": "T03 - Prepare scope and WBS",
+    "body": "## Objective\nPrepare scope and WBS for CampusHelp.\n## Description\nShow four phases and twelve work packages.\n## Deliverable\nwbs.md\n## Acceptance criteria\n- [ ] Show four phases and twelve work packages\n- [ ] Self-review documented (individual adaptation).\n## Dependency\nT01\n## Estimated effort\n4 hours\n## Priority\nMedium\n## Completion evidence\nPending actual work; add file and pull request links.",
+    "label": "planning",
+    "milestone": 1,
+    "hours": 4,
+    "priority": "Medium",
+    "start": 2,
+    "end": 2
+  },
+  {
+    "title": "T04 - Prepare schedule, dependencies and budget",
+    "body": "## Objective\nPrepare schedule, dependencies and budget for CampusHelp.\n## Description\nShow dependencies, dates, 45 hours and budget.\n## Deliverable\nschedule.md\n## Acceptance criteria\n- [ ] Show dependencies, dates, 45 hours and budget\n- [ ] Self-review documented (individual adaptation).\n## Dependency\nT03\n## Estimated effort\n4 hours\n## Priority\nHigh\n## Completion evidence\nPending actual work; add file and pull request links.",
+    "label": "planning",
+    "milestone": 2,
+    "hours": 4,
+    "priority": "High",
+    "start": 3,
+    "end": 4
+  },
+  {
+    "title": "T05 - Design initial wireframes",
+    "body": "## Objective\nDesign initial wireframes for CampusHelp.\n## Description\nShow student and administrator screen flows.\n## Deliverable\nwireframes.md\n## Acceptance criteria\n- [ ] Show student and administrator screen flows\n- [ ] Self-review documented (individual adaptation).\n## Dependency\nT02\n## Estimated effort\n4 hours\n## Priority\nMedium\n## Completion evidence\nPending actual work; add file and pull request links.",
+    "label": "design",
+    "milestone": 2,
+    "hours": 4,
+    "priority": "Medium",
+    "start": 3,
+    "end": 4
+  },
+  {
+    "title": "T06 - Develop risk register and quality plan",
+    "body": "## Objective\nDevelop risk register and quality plan for CampusHelp.\n## Description\nIdentify five risks, owners and mitigation.\n## Deliverable\nrisk-quality.md\n## Acceptance criteria\n- [ ] Identify five risks, owners and mitigation\n- [ ] Self-review documented (individual adaptation).\n## Dependency\nT03\n## Estimated effort\n4 hours\n## Priority\nMedium\n## Completion evidence\nPending actual work; add file and pull request links.",
+    "label": "risk",
+    "milestone": 2,
+    "hours": 4,
+    "priority": "Medium",
+    "start": 3,
+    "end": 4
+  },
+  {
+    "title": "T07 - Create student request interface prototype",
+    "body": "## Objective\nCreate student request interface prototype for CampusHelp.\n## Description\nValidate required fields and generate request ID.\n## Deliverable\n../index.html\n## Acceptance criteria\n- [ ] Validate required fields and generate request ID\n- [ ] Self-review documented (individual adaptation).\n## Dependency\nT05\n## Estimated effort\n4 hours\n## Priority\nHigh\n## Completion evidence\nPending actual work; add file and pull request links.",
+    "label": "design",
+    "milestone": 3,
+    "hours": 4,
+    "priority": "High",
+    "start": 5,
+    "end": 5
+  },
+  {
+    "title": "T08 - Create administrator dashboard prototype",
+    "body": "## Objective\nCreate administrator dashboard prototype for CampusHelp.\n## Description\nShow counts, assignment and status controls.\n## Deliverable\n../index.html\n## Acceptance criteria\n- [ ] Show counts, assignment and status controls\n- [ ] Self-review documented (individual adaptation).\n## Dependency\nT05\n## Estimated effort\n4 hours\n## Priority\nHigh\n## Completion evidence\nPending actual work; add file and pull request links.",
+    "label": "design",
+    "milestone": 3,
+    "hours": 4,
+    "priority": "High",
+    "start": 6,
+    "end": 6
+  },
+  {
+    "title": "T09 - Prepare and execute prototype test cases",
+    "body": "## Objective\nPrepare and execute prototype test cases for CampusHelp.\n## Description\nRecord six observed results and pass/fail.\n## Deliverable\ntesting.md\n## Acceptance criteria\n- [ ] Record six observed results and pass/fail\n- [ ] Self-review documented (individual adaptation).\n## Dependency\nT07, T08\n## Estimated effort\n4 hours\n## Priority\nHigh\n## Completion evidence\nPending actual work; add file and pull request links.",
+    "label": "testing",
+    "milestone": 3,
+    "hours": 4,
+    "priority": "High",
+    "start": 7,
+    "end": 7
+  },
+  {
+    "title": "T10 - Evaluate and document change request",
+    "body": "## Objective\nEvaluate and document change request for CampusHelp.\n## Description\nAssess scope, cost, schedule and decision.\n## Deliverable\nchange.md\n## Acceptance criteria\n- [ ] Assess scope, cost, schedule and decision\n- [ ] Self-review documented (individual adaptation).\n## Dependency\nDay 6 client request\n## Estimated effort\n3 hours\n## Priority\nMedium\n## Completion evidence\nPending actual work; add file and pull request links.",
+    "label": "change-request",
+    "milestone": 4,
+    "hours": 3,
+    "priority": "Medium",
+    "start": 6,
+    "end": 8
+  },
+  {
+    "title": "T11 - Perform final verification and issue review",
+    "body": "## Objective\nPerform final verification and issue review for CampusHelp.\n## Description\nCheck evidence and unresolved issues.\n## Deliverable\nverification.md\n## Acceptance criteria\n- [ ] Check evidence and unresolved issues\n- [ ] Self-review documented (individual adaptation).\n## Dependency\nT09, T10\n## Estimated effort\n3 hours\n## Priority\nHigh\n## Completion evidence\nPending actual work; add file and pull request links.",
+    "label": "testing",
+    "milestone": 4,
+    "hours": 3,
+    "priority": "High",
+    "start": 9,
+    "end": 9
+  },
+  {
+    "title": "T12 - Consolidate final report and closure documents",
+    "body": "## Objective\nConsolidate final report and closure documents for CampusHelp.\n## Description\nCompile report, links and reflection.\n## Deliverable\nclosure.md\n## Acceptance criteria\n- [ ] Compile report, links and reflection\n- [ ] Self-review documented (individual adaptation).\n## Dependency\nT11\n## Estimated effort\n3 hours\n## Priority\nMedium\n## Completion evidence\nPending actual work; add file and pull request links.",
+    "label": "documentation",
+    "milestone": 4,
+    "hours": 3,
+    "priority": "Medium",
+    "start": 10,
+    "end": 10
+  }
+]

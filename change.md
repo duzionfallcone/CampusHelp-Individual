@@ -1,0 +1,2 @@
+# CR-01 — Automatic email acknowledgment
+Simulated Day 6 client request. Outside baseline: live email explicitly excluded. Additional estimate: 3 hours × 50,000 = 150,000 UZS; revised total if approved: 48 hours / 2,400,000 UZS. Affects T07, T09 and M3; adds integration and privacy risk. Recommendation: defer live email to future release; retain on-screen confirmation. Baseline unchanged if accepted. Final decision and date: pending student review.
